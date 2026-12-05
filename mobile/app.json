@@ -21,6 +21,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9012b5a9-1fab-4835-bf57-5a6d9c9f1d6a"
+      }
+    },
+    "owner": "harshun0"
   }
 }
